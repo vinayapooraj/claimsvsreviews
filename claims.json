@@ -1,0 +1,40 @@
+{
+  "product_name": "Vitamin B5 10% Moisturiser",
+  "price_inr": 332,
+  "skin_type": "Oily / Combination, Acne Prone",
+  "benefit_claims": [
+    "Hydrating",
+    "Repairing",
+    "Nourishing",
+    "Provides lightweight moisturization",
+    "Soothes",
+    "Deep, oil-free moisturization",
+    "Radical scavenging effect",
+    "Inhibits cellular free radical formation",
+    "Provides clear, fresh skin",
+    "Multi-level hydration",
+    "Repairs skin barrier",
+    "Provides wound healing and anti-inflammatory effects",
+    "Reduces TEWL (Trans-Epidermal Water Loss)",
+    "Boosts oxygenation of skin cells",
+    "Increased cell metabolism and cell regeneration"
+  ],
+  "key_ingredients": [
+    "Vitamin B5 (Panthenol)",
+    "Zinc",
+    "Copper",
+    "Magnesium",
+    "Hyaluronic Acid",
+    "Betaine",
+    "Biosaccharide Gum",
+    "Allantoin",
+    "Xylitylglucoside",
+    "Anhydroxylitol",
+    "Xylitol"
+  ],
+  "free_from_claims": [
+    "Fragrance Free",
+    "Non-comedogenic",
+    "Essential Oil Free"
+  ]
+}

@@ -1,0 +1,6 @@
+.env
+reviews_raw.txt
+page_text.txt
+reviews.csv
+reviews_tagged.csv
+__pycache__/
